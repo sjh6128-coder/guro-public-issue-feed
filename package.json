@@ -1,0 +1,10 @@
+{
+  "name": "guro-public-issues-feed",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "dependencies": {
+    "fast-xml-parser": "5.12.1",
+    "parse5": "7.3.0"
+  }
+}
